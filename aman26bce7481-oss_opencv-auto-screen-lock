@@ -1,0 +1,35 @@
+# 🔒 OpenCV Auto Screen Lock
+
+A lightweight Python computer vision utility that monitors your webcam using OpenCV and automatically locks your Windows PC when you step away from your desk.
+
+## ✨ Features
+- **Real-Time Face Detection:** Uses OpenCV Haar Cascades with multi-angle tilt support (`0°`, `-25°`, `25°`).
+- **False-Trigger Protection:** Waits for 30 consecutive frames (~2 seconds) without a face before locking, preventing accidental locks when you blink or look away briefly.
+- **Native Windows Locking:** Uses Windows `ctypes` (`LockWorkStation`) for reliable, instant system locking.
+- **Live Status Overlay:** Displays a visual bounding box and frame countdown directly on the preview feed.
+
+## 🛠️ Tech Stack
+- **Python 3.x**
+- **OpenCV (`opencv-contrib-python`)**
+- **NumPy**
+- **Windows `ctypes` API**
+
+## 🚀 Installation & Usage
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com
+   cd opencv-auto-screen-lock
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Run the script:**
+   ```bash
+   python facedetector.py
+   ```
+   - Press **`q`** while the camera window is focused to quit manually.
+
